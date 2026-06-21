@@ -1,0 +1,41 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "description": "MCP server para consultar Azure APIM, App Insights e Web Apps. Permite diagnosticar erros, entender fluxos de API, ler políticas e monitorar telemetria. Use ListAvailableResources e SetActiveResources para configurar os recursos alvo.",
+  "name": "io.github.vpcam/azure-mcp",
+  "version": "0.1.0-beta",
+  "packages": [
+    {
+      "registryType": "nuget",
+      "identifier": "AzureMcp",
+      "version": "0.1.0-beta",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [],
+      "environmentVariables": [
+        {
+          "name": "AZURE_SUBSCRIPTION_ID",
+          "description": "ID da subscription do Azure (único env var obrigatório além da autenticação)",
+          "required": true
+        },
+        {
+          "name": "AZURE_TENANT_ID",
+          "description": "ID do tenant Azure AD — necessário para DefaultAzureCredential em alguns ambientes",
+          "required": false
+        },
+        {
+          "name": "AZURE_CLIENT_ID",
+          "description": "Client ID do Service Principal (opcional — para auth via service principal ou managed identity)",
+          "required": false,
+          "secret": false
+        },
+        {
+          "name": "AZURE_CLIENT_SECRET",
+          "description": "Client Secret do Service Principal (opcional)",
+          "required": false,
+          "secret": true
+        }
+      ]
+    }
+  ]
+}
