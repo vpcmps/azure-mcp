@@ -1,5 +1,10 @@
 # azure-mcp
 
+![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-Cloud_Operations-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![MCP Server](https://img.shields.io/badge/Model_Context_Protocol-Server-111827?style=flat-square)
+[![License](https://img.shields.io/github/license/vpcmps/azure-mcp)](https://github.com/vpcmps/azure-mcp/blob/main/LICENSE)
+
 MCP server para consultar Azure API Management (APIM), Application Insights e App Service Web Apps diretamente do Claude.
 
 ## Funcionalidades
